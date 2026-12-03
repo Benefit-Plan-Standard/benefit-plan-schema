@@ -8,6 +8,7 @@ An adopter of the Benefit Plan Standard reads or writes the schema in its own pr
 - **What it does with the schema:** reads the CMS monthly Part D formulary file into the shape of the pharmacy module v0.2.1, for 2027 Medicare Part D plans.
 - **Adopted:** the Benefit Plan Standard 1.2.0 draft, at draft 5, with the pharmacy module v0.2.1.
 - **Evidence:** a validation run of Humana Gold Plus Giveback H1036-305 for 2027 against the pharmacy module v0.2.1 schema, October 2026.
+- **Validated 1.3.0 draft 1:** a validation run of 47 contract year 2027 Part D plans from RxCare's export, against the tag `v1.3.0-draft.1`, December 2, 2026: valid against core 1.3.0 with the pharmacy module v0.2.3, and against core 1.2.0 with the pharmacy module v0.2.2, with `scripts/validate.js` and RxCare's own JSON Schema checks. 0 errors; 10 advisory plan-type vocabulary warnings, which do not fail validation.
 - **Listed:** at the request of RxCare, October 23, 2026.
 - **Independence:** no relationship to the maintainer other than the CMS Real-Time Benefits workgroup.
 
