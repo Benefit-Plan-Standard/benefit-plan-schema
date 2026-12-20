@@ -37,7 +37,7 @@ Released after 9 published drafts (`v1.2.0-draft.1` to `v1.2.0-draft.9`) and 2 i
 
 1.2.1 was not tagged: its importer changes ship in 1.3.0 (decided by Diego Orofino on 2026-11-26), and its list is this one.
 
-1. **Amounts that cover both networks together.** Draft 1 (2026-11-27) adds the 4 `combined_*` accumulator slots and the ref value `combined`, and the Medicare Advantage and Marketplace importers write them (`docs/changelog.md`). Still open before the final: 2 independent adopters validating a draft, and the HL7 validator run over the regenerated Bundles.
+1. **Amounts that cover both networks together.** Draft 1 (2026-11-27) adds the 4 `combined_*` accumulator slots and the ref value `combined`, and the Medicare Advantage and Marketplace importers write them (`docs/changelog.md`). Still open before the final: the HL7 validator run over the regenerated Bundles. Draft 1 is validated by 1 independent adopter, RxCare, and by the reference implementation, HealthPlanAPI (`ADOPTERS.md`); the release rule changed with this draft (`docs/governance.md`, Releases).
 2. **"Up to $X" with no floor.** The description of `cost_shares[].amount_min` says that `amount_min` stays null when the document prints a ceiling with no floor, such as "Up to $150 copay", written as `amount` null and `amount_max` 150. It is 0 only when the source states a floor of 0, as the CMS Plan Benefit Package files do for a copay range. A clarification of the description, with no change to the schema's structure.
 
 ## Evidence from implementation (2026-08)

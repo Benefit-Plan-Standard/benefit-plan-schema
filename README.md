@@ -170,7 +170,7 @@ The schema follows **semantic versioning**:
 
 Current version: **v1.2.0** (backward-compatible with v1.1.0 and v1.0.0), released on 2026-11-13
 
-Drafts: v1.2.0 was published as 9 drafts before its release, each a git tag on this repository (`v1.2.0-draft.1` through `v1.2.0-draft.9`), so any draft can still be checked out by its tag; the release is tagged `v1.2.0`. Under the release rule in `docs/governance.md`, a draft becomes final after two independent adopters implement and validate it; the adopters on record are in `ADOPTERS.md`.
+Drafts: v1.2.0 was published as 9 drafts before its release, each a git tag on this repository (`v1.2.0-draft.1` through `v1.2.0-draft.9`), so any draft can still be checked out by its tag; the release is tagged `v1.2.0`. Under the release rule in `docs/governance.md`, a draft becomes final after at least one independent adopter and the reference implementation, HealthPlanAPI, implement and validate it; both are on record in `ADOPTERS.md`. v1.2.0 was released under the earlier rule, two independent adopters.
 
 Next version: **v1.3.0**, a draft. Draft 1 (2026-11-27, tag `v1.3.0-draft.1`) adds 4 optional accumulator slots for an amount that counts what a member pays in and out of network together, and the value `combined` for `deductible_ref` and `moop_ref`; nothing in v1.2.0 changes meaning, and a v1.2.0 document is valid against it. The unreleased 1.2.1 importer changes ship in it ([`docs/changelog.md`](docs/changelog.md), with the migration guidance). The importers write v1.3.0 documents, and `scripts/validate.js` checks against v1.3.0 when no `--schema` is given.
 

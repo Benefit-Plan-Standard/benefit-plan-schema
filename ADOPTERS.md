@@ -1,6 +1,6 @@
 # Adopters
 
-An adopter of the Benefit Plan Standard reads or writes the schema in its own production software, and a validation run of what that software reads or writes is the evidence. Under the release rule in [`docs/governance.md`](docs/governance.md) (Releases), 2 independent adopters take a draft to release, and this file is the record of them. Contributing code to the Benefit Plan Standard is a separate role; see [`CONTRIBUTING.md`](https://github.com/Benefit-Plan-Standard/benefit-plan-docs/blob/main/CONTRIBUTING.md) in the documentation repository. To be listed, open an [issue](https://github.com/Benefit-Plan-Standard/benefit-plan-schema/issues) or a pull request with the evidence: what the software reads or writes, the version or draft it validates against, and the validation run. The maintainer records in each entry whether the adopter is independent of the maintainer.
+An adopter of the Benefit Plan Standard reads or writes the schema in its own production software, and a validation run of what that software reads or writes is the evidence. Under the release rule in [`docs/governance.md`](docs/governance.md) (Releases), a draft becomes final after at least 1 independent adopter and the reference implementation validate it, and this file is the record of both. Contributing code to the Benefit Plan Standard is a separate role; see [`CONTRIBUTING.md`](https://github.com/Benefit-Plan-Standard/benefit-plan-docs/blob/main/CONTRIBUTING.md) in the documentation repository. To be listed, open an [issue](https://github.com/Benefit-Plan-Standard/benefit-plan-schema/issues) or a pull request with the evidence: what the software reads or writes, the version or draft it validates against, and the validation run. The maintainer records in each entry whether the adopter is independent of the maintainer.
 
 ## RxCare
 
@@ -20,3 +20,10 @@ An adopter of the Benefit Plan Standard reads or writes the schema in its own pr
 - **Evidence:** validation of the importer output against the 1.2.0 schema, 13,764 plans across 10 states, October 2026; no validator or converter flags, warnings included.
 - **Listed:** at the request of MyDigiRecords, October 26, 2026; entry confirmed by MyDigiRecords, October 27, 2026.
 - **Independence:** no relationship to the maintainer other than the CMS Real-Time Benefits workgroup.
+
+## Reference implementation: HealthPlanAPI
+
+- **Who:** HealthPlanAPI ([healthplanapi.com](https://healthplanapi.com)), a commercial product.
+- **Independence:** not independent. It is maintained by the author of the Benefit Plan Standard and is never counted as an independent adopter.
+- **What it does with the schema:** imports Benefit Plan Standard documents, stores them, and serves them through its API.
+- **Validated 1.3.0 draft 1:** November 27, 2026, on a development build: the 7,195 Medicare documents of contract year 2027 that the Medicare Advantage importer writes at `v1.3.0-draft.1`, read in and written back with 0 values lost, changed or added. 2,633 of them carry a combined slot.
