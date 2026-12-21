@@ -27,7 +27,7 @@ The schema and supporting materials are maintained under an open governance mode
 ### Releases
 
 1. Draft versions are published for community testing and feedback.  
-2. Final releases require successful implementation and validation by at least two independent adopters. Adopters are recorded in [`ADOPTERS.md`](../ADOPTERS.md), each with its evidence and whether it is independent of the maintainer.  
+2. A final release requires successful implementation and validation by at least one independent adopter and by the reference implementation. The reference implementation is HealthPlanAPI, which is maintained by the author of the Benefit Plan Standard and is never counted as an independent adopter. Both are recorded in [`ADOPTERS.md`](../ADOPTERS.md), each with its evidence and whether it is independent of the maintainer, and the release notes say who validated what.  
 3. Release notes summarize changes and provide migration guidance.
 
 ## Contact
